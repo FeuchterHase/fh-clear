@@ -18,7 +18,7 @@ Die Vorschau zeigt zwölf Haupt-Ribbons und zehn Untergrafiken, jeweils 3× verg
 
 ### Offizieller World of Warships ModHub
 
-**Von Wargaming freigegeben und im offiziellen ModHub veröffentlicht:** [FH Clear im ModHub](https://mods.worldofwarships.com/mod/408). Alle vier FH-Ribbon-Sets sind über die [offizielle WoWS ModStation](https://worldofwarships.eu/en/content/modstation/) verfügbar. Der GitHub-Release-Download bleibt als alternative manuelle Installation verfügbar.
+**Von Wargaming freigegeben und im offiziellen ModHub veröffentlicht:** [FH Clear im ModHub](https://mods.worldofwarships.com/mod/408). [Unsere Übersicht](https://friendly-helpers.de/mods) verlinkt alle fünf FH-Ribbon-Sets im ModHub. Dieses Set ist auch über die [offizielle WoWS ModStation](https://worldofwarships.eu/en/content/modstation/) verfügbar. Der GitHub-Release-Download bleibt als alternative manuelle Installation verfügbar.
 
 ### Download und Installation
 
@@ -40,9 +40,9 @@ Spieloriginale in `res`, `idx`, `res_packages` sowie Loader-/XML-Dateien behalte
 
 **WoWS 15.11.0.0 (Build 13699633) ist technisch geprüft.** Alle 72 Ribbon-Originalressourcen und die geprüften Ribbon-UI-Dateien sind byteidentisch zu 15.10. Ressourcenpfade, PNG-Maße und Transparenzeigenschaften passen weiterhin. Die bestehenden v1.0.0-Grafiken sind für die manuelle Installation unter 15.11 technisch geeignet. Lokal vorbereitete 15.11-Pakete enthalten aktualisierte deutsche und englische Installationsanleitungen. FeuchterHase hat alle 72 Gefechtsereignisse unter 15.9 einzeln im Spiel getestet. Die aktuelle Clientzuordnung ist im jeweiligen ModHub-Eintrag angegeben.
 
-Alle vier FH-Stile belegen dieselben 72 PNG-Pfade und schließen sich gegenseitig aus. Andere Ribbon-Mods mit denselben Pfaden können ebenfalls überschrieben werden. Nur eine Ribbon-Ersetzung für diese Ressourcen auswählen.
+Alle fünf FH-Stile belegen dieselben 72 PNG-Pfade und schließen sich gegenseitig aus. Andere Ribbon-Mods mit denselben Pfaden können ebenfalls überschrieben werden. Nur eine Ribbon-Ersetzung für diese Ressourcen auswählen.
 
-Die anderen drei Stile: [FH Modern Military](https://github.com/FeuchterHase/fh-modern-military) · [FH Premium Gaming](https://github.com/FeuchterHase/fh-premium-gaming) · [FH Naval Heritage](https://github.com/FeuchterHase/fh-naval-heritage).
+Weitere FH-Stile · [FH Modern Military](https://github.com/FeuchterHase/fh-modern-military) · [FH Premium Gaming](https://github.com/FeuchterHase/fh-premium-gaming) · [FH Naval Heritage](https://github.com/FeuchterHase/fh-naval-heritage) · [FH Dazzle](https://github.com/FeuchterHase/fh-dazzle).
 
 ### Projekt und Kontakt
 
@@ -60,7 +60,7 @@ The preview shows twelve main ribbons and ten sub-ribbons, each enlarged 3×.
 
 ### Official World of Warships ModHub
 
-**Approved by Wargaming and published in the official ModHub:** [FH Clear on ModHub](https://mods.worldofwarships.com/mod/408). All four FH ribbon sets are available through the [official WoWS ModStation](https://worldofwarships.eu/en/content/modstation/). The GitHub release remains available as an alternative manual download.
+**Approved by Wargaming and published in the official ModHub:** [FH Clear on ModHub](https://mods.worldofwarships.com/mod/408). [Our collection](https://friendly-helpers.de/en/mods) links to all five FH ribbon sets on ModHub. This set is also available through the [official WoWS ModStation](https://worldofwarships.eu/en/content/modstation/). The GitHub release remains available as an alternative manual download.
 
 ### Download and installation
 
@@ -82,9 +82,9 @@ Keep original files in `res`, `idx` and `res_packages`, and loader/XML files, un
 
 **WoWS 15.11.0.0 (build 13699633) has passed the resource compatibility check.** All 72 original ribbon assets and the checked ribbon UI files are byte-identical to 15.10. Resource paths, PNG dimensions, and transparency properties still match. The existing v1.0.0 artwork is technically suitable for manual installation on 15.11. Locally prepared 15.11 packages include updated German and English installation guides. FeuchterHase tested all 72 battle events individually in game on 15.9. The current client assignment is shown in each ModHub listing.
 
-All four FH styles use the same 72 PNG paths and are mutually exclusive. Other ribbon mods writing these paths may also be overwritten. Select only one ribbon replacement for these resources.
+All five FH styles use the same 72 PNG paths and are mutually exclusive. Other ribbon mods writing these paths may also be overwritten. Select only one ribbon replacement for these resources.
 
-The other three styles: [FH Modern Military](https://github.com/FeuchterHase/fh-modern-military) · [FH Premium Gaming](https://github.com/FeuchterHase/fh-premium-gaming) · [FH Naval Heritage](https://github.com/FeuchterHase/fh-naval-heritage).
+Other FH styles · [FH Modern Military](https://github.com/FeuchterHase/fh-modern-military) · [FH Premium Gaming](https://github.com/FeuchterHase/fh-premium-gaming) · [FH Naval Heritage](https://github.com/FeuchterHase/fh-naval-heritage) · [FH Dazzle](https://github.com/FeuchterHase/fh-dazzle).
 
 ### Project and contact
 
